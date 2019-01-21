@@ -88,6 +88,24 @@
 * Type: GET
 * url : http://localhost:4000/product/:productId
 
+## Response
+
+```
+{
+    "message": "Retrieved watch successfully",
+    "retrievedProduct": {
+        "inventory": 11,
+        "name": "watch",
+        "price": 1000,
+        "_id": "5c450706595b4e2f8684515c",
+        "request": {
+            "type": "GET",
+            "url": "http://localhost:4000/product/"
+        }
+    }
+}
+```
+
 * # Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
 * Type: PATCH
 * url: http://localhost:4000/product
