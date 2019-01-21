@@ -10,6 +10,8 @@ The basic functionality of this node application include the following: you can 
 REST DOCUMENTATION
 the default port is 4000, this can be changed in the config file locatated at confg/config.js
 
+In case the header is confusing, this is how it should look like when the token is required:
+![](https://imgur.com/a/PfEdCng)
 
 ## Product endpoints:
 
