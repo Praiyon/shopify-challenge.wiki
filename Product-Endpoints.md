@@ -117,3 +117,18 @@
    ]
  }
 ```
+## Response
+
+```
+{
+    "message": "Product successfully updated",
+    "request": {
+        "type": "PATCH",
+        "url": "http://localhost:4000/product/5c450706595b4e2f8684515c"
+    },
+    "link": {
+        "type": "GET",
+        "href": "http://localhost:4000/product/5c450706595b4e2f8684515c"
+    }
+}
+```
