@@ -19,7 +19,9 @@ https://imgur.com/a/PfEdCng
 * ### Description: Add a product to the market place. Products have a name, price and inventory
 * Type: POST
 * url: http://localhost:4000/product
-* ```body: {
+* body: 
+```
+{
  	"name": "t-shirt",
  	"price": "36",
  	"inventory": "100"
@@ -37,12 +39,13 @@ https://imgur.com/a/PfEdCng
 * Type: PATCH
 * url: http://localhost:4000/product
 * body:
+```
   [
      {"propName" : "price",
      "value" : "1000"}
    ]
  }
-
+```
 
 ## Cart endpoints:
 
@@ -53,7 +56,8 @@ https://imgur.com/a/PfEdCng
 ### * Description: Add an item to the cart
 * Type: POST
 * url: http://localhost:4000/cart
-* ```body: 
+* body: 
+```
  {
    "productId" : "5c450706595b4e2f8684515c"
  }
