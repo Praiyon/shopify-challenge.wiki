@@ -16,7 +16,22 @@
 ```
 token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYXJ0VHlwZSI6ImRlZmF1bHQiLCJpYXQiOjE1NDgwMzE2OTIsImV4cCI6MTU0ODAzNTI5Mn0.PcBbaJXHnGYvAHmVfVGo103mPk2XeXdotSnVIv_iE-o
 ```
+## Response
 
+```
+{
+    "message": "Created Cart successfully",
+    "createdCart": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYXJ0VHlwZSI6ImRlZmF1bHQiLCJpYXQiOjE1NDgwMzcyMjIsImV4cCI6MTU0ODA0MDgyMn0.mGuOdXGyon9m2JaN_zjEMRBEDwVADHzclV4cgFiSS6A",
+        "_id": "5c452c665f63fa319f0e26d2",
+        "request": {
+            "type": "POST",
+            "url": "http://localhost:4000/cart/"
+        }
+    }
+}
+
+```
 
 # Description: Delete item from your cart
 * Type: Delete
