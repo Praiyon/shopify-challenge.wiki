@@ -10,7 +10,7 @@
  	"price": "36",
  	"inventory": "100"
  }
-
+```
 ## Response
 ```
 {
@@ -30,6 +30,7 @@
     }
 }
 
+```
 * # Description: Get information regarding all products
 * Type: GET
 * url : http://localhost:4000/product
