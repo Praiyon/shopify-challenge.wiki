@@ -10,26 +10,7 @@
  	"price": "36",
  	"inventory": "100"
  }
-```
-* # Description: Get information regarding all products
-* Type: GET
-* url : http://localhost:4000/product
 
-* # Description: Get information regarding a specific product
-* Type: GET
-* url : http://localhost:4000/product/:productId
-
-* # Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
-* Type: PATCH
-* url: http://localhost:4000/product
-* body:
-```
-  [
-     {"propName" : "price",
-     "value" : "1000"}
-   ]
- }
-```
 ## Response
 ```
 {
@@ -48,4 +29,71 @@
         }
     }
 }
+
+* # Description: Get information regarding all products
+* Type: GET
+* url : http://localhost:4000/product
+
+```
+{
+    "count": 4,
+    "products": [
+        {
+            "name": "watch",
+            "price": 1000,
+            "inventory": 11,
+            "_id": "5c450706595b4e2f8684515c",
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:3000/products/5c450706595b4e2f8684515c"
+            }
+        },
+        {
+            "name": "sweater",
+            "price": 36,
+            "inventory": 50,
+            "_id": "5c450d7ec3606e3007d109d1",
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:3000/products/5c450d7ec3606e3007d109d1"
+            }
+        },
+        {
+            "name": "t-shirt",
+            "price": 36,
+            "inventory": 100,
+            "_id": "5c450d9db5e8ce300fda9509",
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:3000/products/5c450d9db5e8ce300fda9509"
+            }
+        },
+        {
+            "name": "t-shirt",
+            "price": 36,
+            "inventory": 100,
+            "_id": "5c450dfbc0f1f43013917482",
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:3000/products/5c450dfbc0f1f43013917482"
+            }
+        }
+    ]
+}
+
+```
+* # Description: Get information regarding a specific product
+* Type: GET
+* url : http://localhost:4000/product/:productId
+
+* # Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
+* Type: PATCH
+* url: http://localhost:4000/product
+* body:
+```
+  [
+     {"propName" : "price",
+     "value" : "1000"}
+   ]
+ }
 ```
