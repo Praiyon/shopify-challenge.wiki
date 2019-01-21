@@ -43,7 +43,7 @@ the default port is 4000, this can be changed in the config file locatated at co
 * Type: POST
 * url: http://localhost:4000/cart
 
-* Description: Add an item to the cart
+### * Description: Add an item to the cart
 * Type: POST
 * url: http://localhost:4000/cart
 * body: 
@@ -54,15 +54,15 @@ the default port is 4000, this can be changed in the config file locatated at co
 
 
 
-Description: Delete item from your cart
-Type: Delete
-url: http://localhost:4000/product/:ProductId
-header: token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYXJ0VHlwZSI6ImRlZmF1bHQiLCJpYXQiOjE1NDgwMzE2OTIsImV4cCI6MTU0ODAzNTI5Mn0.PcBbaJXHnGYvAHmVfVGo103mPk2XeXdotSnVIv_iE-o
+### Description: Delete item from your cart
+* Type: Delete
+* url: http://localhost:4000/product/:ProductId
+* header: token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYXJ0VHlwZSI6ImRlZmF1bHQiLCJpYXQiOjE1NDgwMzE2OTIsImV4cCI6MTU0ODAzNTI5Mn0.PcBbaJXHnGYvAHmVfVGo103mPk2XeXdotSnVIv_iE-o
 
 
-PurchaseOrder endpoints
+## PurchaseOrder endpoints
 
-Desctiption: make a purchase
-Type: POST
-url: http://localhost:4000/purchase_order
-header: token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYXJ0VHlwZSI6ImRlZmF1bHQiLCJpYXQiOjE1NDgwMzE2OTIsImV4cCI6MTU0ODAzNTI5Mn0.PcBbaJXHnGYvAHmVfVGo103mPk2XeXdotSnVIv_iE-o
+### description: make a purchase
+* Type: POST
+* url: http://localhost:4000/purchase_order
+* header: token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYXJ0VHlwZSI6ImRlZmF1bHQiLCJpYXQiOjE1NDgwMzE2OTIsImV4cCI6MTU0ODAzNTI5Mn0.PcBbaJXHnGYvAHmVfVGo103mPk2XeXdotSnVIv_iE-o
