@@ -34,9 +34,10 @@
 * # Description: Get information regarding all products
 * Type: GET
 * url : http://localhost:4000/product
+## Sample Response
 
 ```
-## Sample Response
+
 {
     "count": 4,
     "products": [
