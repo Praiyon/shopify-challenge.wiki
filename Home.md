@@ -25,9 +25,13 @@ https://imgur.com/a/PfEdCng
  	"inventory": "100"
  }
 
-* ### Description: Get information regarding a product
+* ### Description: Get information regarding all products
 * Type: GET
 * url : http://localhost:4000/product
+
+* ### Description: Get information regarding a specific product
+* Type: GET
+* url : http://localhost:4000/product/:productId
 
 * ### Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
 * Type: PATCH
