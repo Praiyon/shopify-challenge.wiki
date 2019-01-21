@@ -11,7 +11,7 @@
  	"inventory": "100"
  }
 ```
-## Response
+## Sample Response
 ```
 {
     "message": "Created t-shirt successfully",
@@ -36,7 +36,7 @@
 * url : http://localhost:4000/product
 
 ```
-## Response
+## Sample Response
 {
     "count": 4,
     "products": [
@@ -88,7 +88,7 @@
 * Type: GET
 * url : http://localhost:4000/product/:productId
 
-## Response
+## Sample Response
 
 ```
 {
@@ -108,7 +108,7 @@
 
 * # Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
 * Type: PATCH
-* url: http://localhost:4000/product
+* url: http://localhost:4000/product/:productId
 * body:
 ```
   [
@@ -117,7 +117,7 @@
    ]
  }
 ```
-## Response
+## Sample Response
 
 ```
 {
