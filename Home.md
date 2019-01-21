@@ -19,11 +19,11 @@ https://imgur.com/a/PfEdCng
 * ### Description: Add a product to the market place. Products have a name, price and inventory
 * Type: POST
 * url: http://localhost:4000/product
-* body: {
+* ```body: {
  	"name": "t-shirt",
  	"price": "36",
  	"inventory": "100"
- }
+ }```
 
 * ### Description: Get information regarding all products
 * Type: GET
