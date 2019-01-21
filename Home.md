@@ -53,8 +53,8 @@ https://imgur.com/a/PfEdCng
 ### * Description: Add an item to the cart
 * Type: POST
 * url: http://localhost:4000/cart
-* body: 
- ```{
+* ```body: 
+ {
    "productId" : "5c450706595b4e2f8684515c"
  }
 ```
