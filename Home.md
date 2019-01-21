@@ -17,24 +17,24 @@ the default port is 4000, this can be changed in the config file locatated at co
 * Type: POST
 * url: http://localhost:4000/product
 * body: {
-* 	"name": "t-shirt",
-* 	"price": "36",
-* 	"inventory": "100"
-* }
+ 	"name": "t-shirt",
+ 	"price": "36",
+ 	"inventory": "100"
+ }
 
 * ### Description: Get information regarding a product
 * Type: GET
 * url : http://localhost:4000/product
 
-Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
-Type: PATCH
-url: http://localhost:4000/product
-body:
- [
-    {"propName" : "price",
-    "value" : "1000"}
-  ]
-}
+* Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
+* Type: PATCH
+* url: http://localhost:4000/product
+* body:
+  [
+     {"propName" : "price",
+     "value" : "1000"}
+   ]
+ }
 
 
 Cart endpoints:
