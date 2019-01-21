@@ -106,7 +106,7 @@
 }
 ```
 
-* # Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: }
+* # Description: Make changes to a product. The body contains a list of objects in the form of {propName: name, value: value }
 * Type: PATCH
 * url: http://localhost:4000/product/:productId
 * body:
