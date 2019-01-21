@@ -7,7 +7,7 @@ Task: Barebones of a market place
 
 The basic functionality of this node application include the following: you can add products to the market place, add items to your cart and complete your purchase
 
-REST DOCUMENTATION
+## REST DOCUMENTATION
 the default port is 4000, this can be changed in the config file locatated at confg/config.js
 
 In case the header is confusing, this is how it should look like when the token is required:
