@@ -1,5 +1,5 @@
 
-# Description: Create a new cart. Body of request is empty. This returns a token. The token acts as a unique identifier for the cart and expires in 24 hours so be sure to complete your shopping activities within that time frame. A sample token is provided below
+# Description: Create a new cart. Body of request is empty. This returns a token. The token acts as a unique identifier for the cart and expires in 24 hours so be sure to complete your shopping activities within that time frame. A sample token is provided in the sample headers below
 * Type: POST
 * url: http://localhost:4000/cart
 
